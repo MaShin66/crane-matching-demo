@@ -1,13 +1,13 @@
 {
-  "name": "crane-matching-demo-v2",
+  "name": "crane-matching-demo",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5231 --strictPort",
+    "dev": "vite --port 5230 --strictPort",
     "build": "vite build && cp dist/index.html dist/404.html",
-    "preview": "vite preview --port 5231 --strictPort",
-    "deploy": "BASE=/crane-matching-demo-v2/ npm run build && cd dist && touch .nojekyll && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm deploy && git push -qf https://github.com/MaShin66/crane-matching-demo-v2.git gh-pages"
+    "preview": "vite preview --port 5230 --strictPort",
+    "deploy": "BASE=/crane-matching-demo/ npm run build && cd dist && touch .nojekyll && rm -rf .git && git init -q -b gh-pages && git add -A && git commit -qm deploy && git push -qf https://github.com/MaShin66/crane-matching-demo.git gh-pages"
   },
   "dependencies": {
     "@fontsource-variable/noto-sans-kr": "5.3.2",

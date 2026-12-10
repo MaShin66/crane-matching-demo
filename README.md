@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-브라우저에서 [http://localhost:5231](http://localhost:5231)을 엽니다. 상단에서 기사, 사업주, 관리자로 전환할 수 있습니다. 실서비스 관리자 화면은 별도 주소에서 운영하는 구성입니다.
+브라우저에서 [http://localhost:5230](http://localhost:5230)을 엽니다. 상단에서 기사, 사업주, 관리자로 전환할 수 있습니다. 실서비스 관리자 화면은 별도 주소에서 운영하는 구성입니다.
 
 ## 시연 순서
 
@@ -32,4 +32,4 @@ npm run build
 npm run preview
 ```
 
-결과는 `dist/`에 생성됩니다. 기본 빌드 경로는 `/crane-matching-demo-v2/`이며 `BASE` 환경 변수로 바꿀 수 있습니다. 미리보기 주소는 [http://localhost:5231/crane-matching-demo-v2/](http://localhost:5231/crane-matching-demo-v2/)입니다. 정적 호스팅에서 SPA 경로 직접 접속에 사용할 `dist/404.html`도 함께 생성합니다.
+결과는 `dist/`에 생성됩니다. 기본 빌드 경로는 `/crane-matching-demo/`이며 `BASE` 환경 변수로 바꿀 수 있습니다. 미리보기 주소는 [http://localhost:5230/crane-matching-demo/](http://localhost:5230/crane-matching-demo/)입니다. 정적 호스팅에서 SPA 경로 직접 접속에 사용할 `dist/404.html`도 함께 생성합니다.
